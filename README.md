@@ -1,9 +1,5 @@
 # MemoryMesh — Conflict-Aware Long-Term AI Memory
 
-**Problem:** Naive RAG appends text chunks blindly, returning outdated, duplicated, contradictory, or low-trust facts.
-**Approach:** `src/engine.ts` stores structured bitemporal claims, classifies relations, resolves conflicts via explicit rules (R1–R10) + supersede scoring, and cascades truth maintenance (`STALE`) across `dependsOn` edges.
-**Run:** `npm install && npm test && npm run dev` (opens locally on `http://localhost:5173`, 100% offline with zero API keys).
-
 **6 Deliverables Mapped to 5 Tabs:**
 1. **Memory Graph** -> *Memory Graph* tab (React Flow graph with status colors, typed edges, and provenance drawer).
 2. **Contradiction Engine** -> *Live Console* tab (animated Decision Feed with action badges, rules, and score bars) + *Conflict Inbox* tab.
